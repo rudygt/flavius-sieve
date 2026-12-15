@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the preprint for the mathematics and the software for the verification code."
+type: software
+version: "1.0.0"
+date-released: "2026-12-15"
+repository-code: "https://github.com/rudygt/flavius-sieve"
+title: "Verification code for A discrepancy bound for the Flavius Josephus sieve"
+authors:
+  - given-names: Rudy
+    family-names: Alvarez
+license: MIT
+preferred-citation:
+  type: unpublished
+  status: preprint
+  title: "A discrepancy bound for the Flavius Josephus sieve"
+  authors:
+    - given-names: Rudy
+      family-names: Alvarez
+  year: 2026
+  filename: paper.md
+  url: "https://github.com/rudygt/flavius-sieve/blob/v1.0.0/paper.md"
+  license: CC-BY-4.0
+  notes: "AI-assisted research preprint dated 15 December 2026."

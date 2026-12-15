@@ -1,0 +1,19 @@
+N F(N)
+1000 35
+10000 112
+100000 357
+1000000 1128
+10000000 3567
+100000000 11284
+1000000000 35682
+10000000000 112837
+100000000000 356824
+1000000000000 1128378
+cases, thresholds, empty runs, integer crossings
+22 2560486 2493911 127
+largest |W_M - main|, |W_b - main| / N^(1/4), dyadic |sum|
+0.126 0.059 0.374
+every N to 5000 against the literal sieve: survivors, thresholds
+79 233275
+transfer blocks, largest D(w)/D(f), largest 2i|w_i-f(i)|/D(w)
+40 1.051 0.445
