@@ -28,29 +28,29 @@ over the entire array, settling a conjecture of Beluhov and recovering Andersson
 
 In this paper we restrict attention to the Flavius column ($j=0$) and improve the $O(N^{1/6})$ counting error (equivalently, the $O(n^{4/3})$ survivor error). The main analytic obstacle is feedback: each floor-function rounding error shifts the arguments of all later stages. Section 1 expresses this dependence by an exact centered recurrence. Section 2 isolates a local discrepancy contraction lemma that decouples the feedback on short blocks without assuming pointwise Lipschitz continuity of the fractional part. Sections 3 and 4 combine this contraction with smooth exponential-sum bounds and Erdős–Turán truncation to prove the following transfer theorem.
 
-**Theorem 1 (Exponent-pair transfer).** *Let $\kappa \in [0, 1/2)$ be such that $(\kappa+\eta, 1/2+\kappa+\eta)$ is an exponent pair for every sufficiently small $\eta > 0$ (in the sense of Definition 3.1 below). Then for all positive integers $N$ and every $\varepsilon > 0$,*
+**Theorem 1 (Exponent-pair transfer).** Let $\kappa \in [0, 1/2)$ be such that $(\kappa+\eta, 1/2+\kappa+\eta)$ is an exponent pair for every sufficiently small $\eta > 0$ (in the sense of Definition 3.1 below). Then for all positive integers $N$ and every $\varepsilon > 0$,
 
 ```math
 F(N) = 2\sqrt{N/\pi} + O_{\kappa,\varepsilon}\!\left(N^{\kappa/(2+2\kappa)+\varepsilon}\right). \qquad (1)
 ```
 
-**Corollary 2 (Self-contained elementary bound).** *For all positive integers $N$ and every $\varepsilon > 0$,*
+**Corollary 2 (Self-contained elementary bound).** For all positive integers $N$ and every $\varepsilon > 0$,
 
 ```math
 F(N) = 2\sqrt{N/\pi} + O_\varepsilon\!\left(N^{1/14+\varepsilon}\right), \qquad a(n) = \frac{\pi}{4} n^2 + O_\varepsilon\!\left(n^{8/7+\varepsilon}\right).
 ```
 
-*This follows from Theorem 1 with $\kappa = 1/6$ and is proved without invoking Bourgain's theorem or the Exponent Database via Proposition A.1 in Appendix A.*
+This follows from Theorem 1 with $\kappa = 1/6$ and is proved without invoking Bourgain's theorem or the Exponent Database via Proposition A.1 in Appendix A.
 
-**Corollary 3 (Bourgain bound).** *For all positive integers $N$ and every $\varepsilon > 0$,*
+**Corollary 3 (Bourgain bound).** For all positive integers $N$ and every $\varepsilon > 0$,
 
 ```math
 F(N) = 2\sqrt{N/\pi} + O_\varepsilon\!\left(N^{13/194+\varepsilon}\right), \qquad a(n) = \frac{\pi}{4} n^2 + O_\varepsilon\!\left(n^{1+13/97+\varepsilon}\right). \qquad (2)
 ```
 
-*This follows from Theorem 1 with $\kappa = 13/84$, using Bourgain's exponent pair $(\varepsilon+13/84, \varepsilon+55/84)$ [Bou17, Theorem 6].*
+This follows from Theorem 1 with $\kappa = 13/84$, using Bourgain's exponent pair $(\varepsilon+13/84, \varepsilon+55/84)$ [Bou17, Theorem 6].
 
-**Remark 4 (General exponent pairs and the $\beta(1/2)$ barrier).** *Applying the same truncation in Section 4 with a general exponent pair $(k,\ell)$ and cutoff $H = \lfloor \sqrt{J}/s^\rho \rfloor$ gives an error $O_\varepsilon(N^{\rho/2+\varepsilon})$, where $\rho = (\ell-1/2)/(1+k)$ when $\ell - k \ge 1/2$ (worst scale $J \asymp s$) and $\rho = k/(2+3k-2\ell)$ when $\ell - k \le 1/2$ (worst scale at the $H=1$ crossover $J \asymp s^{2\rho}$). Even if different exponent pairs are used at different dyadic scales $J$, at the single scale $J \asymp s^{(1-\alpha)/2}$ with $H = \sqrt{J}/s^\alpha$ one has $T \asymp Hs/\sqrt{J} = s^{1-\alpha} \asymp J^2$, i.e. $J \asymp T^{1/2}$. Improving $\alpha = 13/97$ within this framework therefore requires improving the critical-line exponential-sum exponent $\beta(1/2) \le 1/4 + 13/84$ [Bou17], so off-symmetry hull vertices cannot improve $13/194$. Conversely, under the Exponent Pair Hypothesis ($\kappa = 0$), Theorem 1 yields $F(N) = 2\sqrt{N/\pi} + O_\varepsilon(N^\varepsilon)$: neither the endpoint estimate $O(1)$ nor the small-frequency bound $O(\log N)$ creates a secondary barrier.*
+**Remark 4 (General exponent pairs and the $\beta(1/2)$ barrier).** Applying the same truncation in Section 4 with a general exponent pair $(k,\ell)$ and cutoff $H = \lfloor \sqrt{J}/s^\rho \rfloor$ gives an error $O_\varepsilon(N^{\rho/2+\varepsilon})$, where $\rho = (\ell-1/2)/(1+k)$ when $\ell - k \ge 1/2$ (worst scale $J \asymp s$) and $\rho = k/(2+3k-2\ell)$ when $\ell - k \le 1/2$ (worst scale at the $H=1$ crossover $J \asymp s^{2\rho}$). Even if different exponent pairs are used at different dyadic scales $J$, at the single scale $J \asymp s^{(1-\alpha)/2}$ with $H = \sqrt{J}/s^\alpha$ one has $T \asymp Hs/\sqrt{J} = s^{1-\alpha} \asymp J^2$, i.e. $J \asymp T^{1/2}$. Improving $\alpha = 13/97$ within this framework therefore requires improving the critical-line exponential-sum exponent $\beta(1/2) \le 1/4 + 13/84$ [Bou17], so off-symmetry hull vertices cannot improve $13/194$. Conversely, under the Exponent Pair Hypothesis ($\kappa = 0$), Theorem 1 yields $F(N) = 2\sqrt{N/\pi} + O_\varepsilon(N^\varepsilon)$: neither the endpoint estimate $O(1)$ nor the small-frequency bound $O(\log N)$ creates a secondary barrier.
 
 ---
 
@@ -88,16 +88,19 @@ and for $j \ge 1$ and $j \ge 2$ respectively,
 W_j = P_{j-1}\!\left(w_j + \tfrac{1}{2}\right), \qquad b_j = \frac{P_{j-2}}{2(j-1)}.
 ```
 
-**Lemma 5 (Centered crossing identity).** *For every positive integer $N$:*
-1. *For every $j \ge 1$, $0 \le \theta_j < 1$, so $\lfloor w_j \rfloor = v_j$ and $`\{w_j\} = \theta_j`$.*
-2. *For every $j \ge 2$,*
+**Lemma 5 (Centered crossing identity).** For every positive integer $N$:
 
-   ```math
-   w_{j-1} = w_j + \frac{w_j + \{w_j\}}{2(j-1)}, \qquad W_{j-1} - W_j = b_j\!\left(\{w_j\} - \tfrac{1}{2}\right). \qquad (4)
-   ```
+**(1)** For every $j \ge 1$, $0 \le \theta_j < 1$, so $\lfloor w_j \rfloor = v_j$ and $`\{w_j\} = \theta_j`$.
 
-3. *The weights $b_j$ are positive and strictly decreasing, with $b_{j+1}/b_j = (2j-1)/(2j)$ for $j \ge 2$, and $b_j \asymp j^{-1/2}$.*
-4. *$`W_1 - F(N) \in \{0, 1/2\}`$.*
+**(2)** For every $j \ge 2$,
+
+```math
+w_{j-1} = w_j + \frac{w_j + \{w_j\}}{2(j-1)}, \qquad W_{j-1} - W_j = b_j\!\left(\{w_j\} - \tfrac{1}{2}\right). \qquad (4)
+```
+
+**(3)** The weights $b_j$ are positive and strictly decreasing, with $b_{j+1}/b_j = (2j-1)/(2j)$ for $j \ge 2$, and $b_j \asymp j^{-1/2}$.
+
+**(4)** $`W_1 - F(N) \in \{0, 1/2\}`$.
 
 *Proof.* (1) If $v_j = 0$, then $X_{v_j} = N \ge 0 = j v_j$. If $v_j = k \ge 1$, then $q_k \ge j$ and $X_{k-1} = (k+1)q_k + r_k$ with $r_k \in [0, k]$, so the update (3) yields $X_k = k q_k + r_k \ge j k = j v_j$ (even when $q_k > j$). In either case, maximality of $v_j$ means stage $k = v_j+1$ fails the threshold, so $X_{v_j} < j(v_j+2)$. Thus $0 \le X_{v_j} - j v_j < 2j$, giving $0 \le \theta_j < 1$ (including exact integer crossings $\theta_j = 0$ and the case $v_j = 0$).
 
@@ -135,15 +138,17 @@ so $b_j = P_{j-2}/(2(j-1)) \asymp j^{-1/2}$.
 
 Write $s = \sqrt{N}$ and $M = \lfloor s \rfloor$. We assume $N \ge 4$ so $M \ge 2$.
 
-**Lemma 6 (Endpoint estimate and uniform frozen numerator).** *With $s = \sqrt{N}$ and $M = \lfloor s \rfloor$:*
-1. *$W_M = 2s/\sqrt{\pi} + O(1)$.*
-2. *Uniformly for all integers $1 \le b \le M$,*
+**Lemma 6 (Endpoint estimate and uniform frozen numerator).** With $s = \sqrt{N}$ and $M = \lfloor s \rfloor$:
 
-   ```math
-   W_b = \frac{2s}{\sqrt{\pi}} + O(N^{1/4}),
-   ```
+**(1)** $W_M = 2s/\sqrt{\pi} + O(1)$.
 
-   *and in particular $W_b \asymp s$ uniformly for $1 \le b \le M$ once $N$ is sufficiently large.*
+**(2)** Uniformly for all integers $1 \le b \le M$,
+
+```math
+W_b = \frac{2s}{\sqrt{\pi}} + O(N^{1/4}),
+```
+
+and in particular $W_b \asymp s$ uniformly for $1 \le b \le M$ once $N$ is sufficiently large.
 
 *Proof.* Writing $X_{k-1} = (k+1)q_k + r_k$ and $X_k = k q_k + r_k$ with $r_k \in [0, k]$, we have $(k+1)X_k - k X_{k-1} = r_k \in [0, k]$. Telescoping from $k = 1$ to $m$ gives
 
@@ -187,24 +192,25 @@ For a finite sequence of real numbers $`(z_i)_{i \in I}`$ indexed by a nonempty 
 
 where $I'$ runs over all contiguous integer subintervals of $I$ and $E$ runs over all half-open circular arcs on $\mathbb{R}/\mathbb{Z}$ (with $|E| \in [0, 1]$ denoting arc length). Passing to one-sided limits gives the same supremum for open or closed arcs.
 
-**Lemma 7 (Local discrepancy transfer).** *Let $J \ge 2$ be an integer and let $I = [a, b] \cap \mathbb{Z} \subseteq [J, 2J) \cap [2, M]$ be a block of length $|I| \le J/2$. Define the frozen smooth approximation on $I$ by*
+**Lemma 7 (Local discrepancy transfer).** Let $J \ge 2$ be an integer and let $I = [a, b] \cap \mathbb{Z} \subseteq [J, 2J) \cap [2, M]$ be a block of length $|I| \le J/2$. Define the frozen smooth approximation on $I$ by
 
 ```math
 f(i) = \frac{W_b}{P_{i-1}} - \frac{1}{2}.
 ```
 
 *Then:*
-1. *For every $i \in I$,*
 
-   ```math
-   |w_i - f(i)| \le \frac{b_{i+1}}{P_{i-1}}\,\mathcal{D}_I(w) = \frac{\mathcal{D}_I(w)}{2i} \le \frac{\mathcal{D}_I(w)}{2J}.
-   ```
+**(1)** For every $i \in I$,
 
-2. *The discrepancies on $I$ satisfy*
+```math
+|w_i - f(i)| \le \frac{b_{i+1}}{P_{i-1}}\,\mathcal{D}_I(w) = \frac{\mathcal{D}_I(w)}{2i} \le \frac{\mathcal{D}_I(w)}{2J}.
+```
 
-   ```math
-   \mathcal{D}_I(w) \le \mathcal{D}_I(f) + \frac{|I|}{J}\,\mathcal{D}_I(w), \qquad \text{and hence} \qquad \mathcal{D}_I(w) \le 2\mathcal{D}_I(f). \qquad (7)
-   ```
+**(2)** The discrepancies on $I$ satisfy
+
+```math
+\mathcal{D}_I(w) \le \mathcal{D}_I(f) + \frac{|I|}{J}\,\mathcal{D}_I(w), \qquad \text{and hence} \qquad \mathcal{D}_I(w) \le 2\mathcal{D}_I(f). \qquad (7)
+```
 
 *Proof.* First observe that for any sequence $(z_i)$ and any subinterval $I' \subseteq I$, letting $`N(u) = \#\{i \in I' : \{z_i\} \in [0, u)\}`$ for $u \in [0, 1]$, we have $`\int_0^1 \mathbf{1}_{x < u}\thinspace du = 1 - x`$ for $x \in [0, 1)$, and therefore
 
@@ -263,24 +269,26 @@ B(v) = \int_0^1 (1 - u^2)^{v-1}\,du = \frac{1}{2}\int_0^\infty e^{-vz}(1 - e^{-z
 where the second form follows from the substitution $1 - u^2 = e^{-z}$.
 
 **Lemma 8 (Smooth phase derivatives).**
-1. *For every integer $j \ge 1$, $B(j) = 1/P_{j-1}$.*
-2. *For every fixed integer $r \ge 0$ and all real $v \ge 1$,*
 
-   ```math
-   B^{(r)}(v) = \frac{(-1)^r}{2}\Gamma\!\left(r + \tfrac{1}{2}\right) v^{-r-1/2} + O_r\!\left(v^{-r-3/2}\right). \qquad (10)
-   ```
+**(1)** For every integer $j \ge 1$, $B(j) = 1/P_{j-1}$.
 
-3. *For $J \ge 1$, define the $J$-dependent phase $G : [1, 2] \to \mathbb{R}$ by*
+**(2)** For every fixed integer $r \ge 0$ and all real $v \ge 1$,
 
-   ```math
-   G(u) = -\frac{4\sqrt{J}}{\sqrt{\pi}}\, B(Ju). \qquad (11)
-   ```
+```math
+B^{(r)}(v) = \frac{(-1)^r}{2}\Gamma\!\left(r + \tfrac{1}{2}\right) v^{-r-1/2} + O_r\!\left(v^{-r-3/2}\right). \qquad (10)
+```
 
-   *Then $G$ is independent of $W_b$, $b$, and $m$, and for every fixed integer $p \ge 0$, uniformly for $u \in [1, 2]$,*
+**(3)** For $J \ge 1$, define the $J$-dependent phase $G : [1, 2] \to \mathbb{R}$ by
 
-   ```math
-   G^{(p+1)}(u) = \frac{d^p}{du^p}\!\left(u^{-3/2}\right) + O_p(J^{-1}). \qquad (12)
-   ```
+```math
+G(u) = -\frac{4\sqrt{J}}{\sqrt{\pi}}\, B(Ju). \qquad (11)
+```
+
+Then $G$ is independent of $W_b$, $b$, and $m$, and for every fixed integer $p \ge 0$, uniformly for $u \in [1, 2]$,
+
+```math
+G^{(p+1)}(u) = \frac{d^p}{du^p}\!\left(u^{-3/2}\right) + O_p(J^{-1}). \qquad (12)
+```
 
 *Proof.* (1) Directly $B(1) = 1 = 1/P_0$. Integration by parts (or the Beta-function identity $B(v) = \frac{1}{2}\mathrm{B}(1/2, v) = \frac{\sqrt{\pi}\Gamma(v)}{2\Gamma(v+1/2)}$) gives $B(v+1) = \frac{2v}{2v+1}B(v)$, matching $1/P_j = \frac{2j}{2j+1}(1/P_{j-1})$.
 
@@ -336,7 +344,7 @@ whenever $T \ge J \ge 1$, $I' \subseteq [J, 2J]$ is an interval of integers, and
 \left|F^{(p+1)}(u) - \frac{d^p}{du^p}(u^{-\sigma})\right| \le \delta \qquad (u \in [1, 2],\; 0 \le p \le P).
 ```
 
-**Proposition 9 (Large-parameter estimate).** *Let $\kappa \in [0, 1/2)$ and suppose $(\kappa+\eta, 1/2+\kappa+\eta)$ is an exponent pair for every sufficiently small $\eta > 0$. Then for every $\eta > 0$, there exists $J_0 = J_0(\kappa, \eta) \ge 2$ such that for all $J \ge J_0$, all $T \ge J$, and all integer intervals $I' \subseteq [J, 2J]$,*
+**Proposition 9 (Large-parameter estimate).** Let $\kappa \in [0, 1/2)$ and suppose $(\kappa+\eta, 1/2+\kappa+\eta)$ is an exponent pair for every sufficiently small $\eta > 0$. Then for every $\eta > 0$, there exists $J_0 = J_0(\kappa, \eta) \ge 2$ such that for all $J \ge J_0$, all $T \ge J$, and all integer intervals $I' \subseteq [J, 2J]$,
 
 ```math
 \left|\sum_{j \in I'} \mathrm{e}\!\left(T G(j/J)\right)\right| \ll_{\kappa,\eta} T^{\kappa+\eta} \sqrt{J}. \qquad (15)
@@ -350,7 +358,7 @@ The two concrete inputs used in Corollaries 2 and 3 are:
 
 ### 3.3. Elementary bound for small parameters
 
-**Lemma 10 (Small-parameter estimate).** *There exists an absolute constant $J_1 \ge 2$ such that for all $J \ge J_1$, all $0 < T < J$, and all integer intervals $I' \subseteq [J, 2J)$,*
+**Lemma 10 (Small-parameter estimate).** There exists an absolute constant $J_1 \ge 2$ such that for all $J \ge J_1$, all $0 < T < J$, and all integer intervals $I' \subseteq [J, 2J)$,
 
 ```math
 \left|\sum_{j \in I'} \mathrm{e}\!\left(T G(j/J)\right)\right| \ll \sqrt{J} + \frac{J}{T}. \qquad (16)
@@ -370,9 +378,9 @@ Write $\phi(j) = T G(j/J)$ and $\Delta_j = \phi(j+1) - \phi(j)$ for $j, j+1 \in 
 
 In particular, the increments $\Delta_j$ are strictly decreasing, so reversing the order of summation (or conjugating and shifting by $+1$) produces strictly increasing increments $1 - \Delta_j$ suitable for the Kusmin–Landau inequality [MV, Theorem 16.5]: if $\alpha_1, \ldots, \alpha_L$ have increasing first differences in $[\Delta, 1-\Delta]$ with $0 < \Delta \le 1/2$, then $|\sum_{n=1}^L \mathrm{e}(\alpha_n)| \le \cot(\pi\Delta/2) \ll \Delta^{-1}$.
 
-*Case 1: $T \le J/4$.* Then $\frac{T}{4J} \le \Delta_j \le \frac{3}{8} < \frac{1}{2}$, so $1 - \Delta_j \in [\frac{5}{8}, 1 - \frac{T}{4J}] \subset [\frac{T}{4J}, 1 - \frac{T}{4J}]$ is strictly increasing. (Any fixed threshold $T \le c J$ with $c < 2/3$ works identically.) Applying [MV, Theorem 16.5] to $-\phi(j) + j$ gives $|\sum_{j \in I'} \mathrm{e}(\phi(j))| \ll J/T$.
+**Case 1.** $T \le J/4$. Then $\frac{T}{4J} \le \Delta_j \le \frac{3}{8} < \frac{1}{2}$, so $1 - \Delta_j \in [\frac{5}{8}, 1 - \frac{T}{4J}] \subset [\frac{T}{4J}, 1 - \frac{T}{4J}]$ is strictly increasing. (Any fixed threshold $T \le c J$ with $c < 2/3$ works identically.) Applying [MV, Theorem 16.5] to $-\phi(j) + j$ gives $|\sum_{j \in I'} \mathrm{e}(\phi(j))| \ll J/T$.
 
-*Case 2: $J/4 < T < J$.* Then $0 < \Delta_j \le 3/2$ and $\Delta_j - \Delta_{j+1} \ge T/(4J^2) > 1/(16J)$. Thus $\Delta_j$ can pass within $J^{-1/2}$ of at most two integers ($0$ and $1$). Around each such integer $k$, the strictly decreasing increments satisfying $|\Delta_j - k| \le J^{-1/2}$ form a contiguous block of length at most $2 J^{-1/2} / (1/(16J)) + 1 = O(\sqrt{J})$. Deleting those indices splits $I'$ into at most $3$ contiguous runs on each of which $k + J^{-1/2} < \Delta_j < k + 1 - J^{-1/2}$ for a fixed integer $`k \in \{0, 1\}`$. On each run, subtracting $kj$ leaves $\mathrm{e}(\phi(j))$ unchanged and places $1 - (\Delta_j - k) \in (J^{-1/2}, 1 - J^{-1/2})$, so [MV, Theorem 16.5] contributes $O(\sqrt{J})$ per run; the deleted indices and $O(1)$ run endpoints contribute $O(\sqrt{J})$ trivially.
+**Case 2.** $J/4 < T < J$. Then $0 < \Delta_j \le 3/2$ and $\Delta_j - \Delta_{j+1} \ge T/(4J^2) > 1/(16J)$. Thus $\Delta_j$ can pass within $J^{-1/2}$ of at most two integers ($0$ and $1$). Around each such integer $k$, the strictly decreasing increments satisfying $|\Delta_j - k| \le J^{-1/2}$ form a contiguous block of length at most $2 J^{-1/2} / (1/(16J)) + 1 = O(\sqrt{J})$. Deleting those indices splits $I'$ into at most $3$ contiguous runs on each of which $k + J^{-1/2} < \Delta_j < k + 1 - J^{-1/2}$ for a fixed integer $`k \in \{0, 1\}`$. On each run, subtracting $kj$ leaves $\mathrm{e}(\phi(j))$ unchanged and places $1 - (\Delta_j - k) \in (J^{-1/2}, 1 - J^{-1/2})$, so [MV, Theorem 16.5] contributes $O(\sqrt{J})$ per run; the deleted indices and $O(1)$ run endpoints contribute $O(\sqrt{J})$ trivially.
 
 Combining both cases yields (16). $\square$
 
@@ -468,7 +476,7 @@ The supplied Python checks (`checks/flavius.py`, `checks/scale.py`, `checks/sums
 
 To make Corollary 2 completely self-contained (independent of Bourgain's theorem and the Exponent Database), we prove the required $\kappa = 1/6$ bound directly for our phase $G(u) = -4\sqrt{J/\pi}\thinspace B(Ju)$.
 
-**Proposition A.1.** *For all integers $J \ge 2$, all $T \ge J$, and all integer intervals $I' \subseteq [J, 2J]$,*
+**Proposition A.1.** For all integers $J \ge 2$, all $T \ge J$, and all integer intervals $I' \subseteq [J, 2J]$,
 
 ```math
 \left|\sum_{n \in I'} \mathrm{e}\!\left(T G(n/J)\right)\right| \ll \sqrt{J}\, T^{1/6}\sqrt{\log(2J)}. \qquad (A.1)
@@ -496,8 +504,8 @@ On the overlap $I' \cap (I' - d)$, both $x/J$ and $(x+d)/J$ lie in $[1, 2]$. By 
 
 Thus the successive increments $\Delta_n = \psi_d(n+1) - \psi_d(n)$ are strictly increasing with $-\Delta_n \asymp Td/J^2$ and $\Delta_{n+1} - \Delta_n \asymp \lambda$. Choose a small absolute constant $c_0 > 0$ such that $Td/J^2 < c_0$ implies $|\Delta_n| \le 1/2$.
 
-- *Small-slope branch ($Td/J^2 < c_0$):* Here $1 + \Delta_n \in [1/2, 1 - c_1 Td/J^2] \subset [c_1 Td/J^2, 1 - c_1 Td/J^2]$ is strictly increasing, so Kusmin–Landau [MV, Theorem 16.5] gives $|C_d| \ll J^2/(Td)$.
-- *Large-slope branch ($Td/J^2 \ge c_0$):* Here $\lambda = Td/J^3 \ge c_0/J$, so $1/\sqrt{\lambda} \ll \sqrt{J} \ll J\sqrt{\lambda}$. We claim $|C_d| \ll J\sqrt{\lambda} + 1/\sqrt{\lambda}$ (cf. [MV, Theorem 16.7]), which therefore reduces to $|C_d| \ll J\sqrt{\lambda}$. Indeed, if $\lambda \ge 1/16$ then $|C_d| \le J \le 4J\sqrt{\lambda}$ trivially. If $\lambda < 1/16$, then the $\Delta_n$ cover a total range $O(J\lambda)$ and hence approach at most $O(1 + J\lambda)$ integers within $\sqrt{\lambda} < 1/4$. Since $\Delta_{n+1} - \Delta_n \gg \lambda$, at most $O(1/\sqrt{\lambda})$ increments fall within $\sqrt{\lambda}$ of each integer, totaling $O((1+J\lambda)/\sqrt{\lambda})$ removed indices. On each of the $O(1 + J\lambda)$ remaining runs, subtracting an integer linear phase and applying Kusmin–Landau costs $O(1/\sqrt{\lambda})$, while the $O(1 + J\lambda)$ run-endpoint terms are also $O((1 + J\lambda)/\sqrt{\lambda})$ because $\lambda < 1/16$ implies $1 < 1/\sqrt{\lambda}$. This proves $|C_d| \ll J\sqrt{\lambda} + 1/\sqrt{\lambda} \ll J\sqrt{\lambda}$.
+- **Small-slope branch** ($Td/J^2 < c_0$). Here $1 + \Delta_n \in [1/2, 1 - c_1 Td/J^2] \subset [c_1 Td/J^2, 1 - c_1 Td/J^2]$ is strictly increasing, so Kusmin–Landau [MV, Theorem 16.5] gives $|C_d| \ll J^2/(Td)$.
+- **Large-slope branch** ($Td/J^2 \ge c_0$). Here $\lambda = Td/J^3 \ge c_0/J$, so $1/\sqrt{\lambda} \ll \sqrt{J} \ll J\sqrt{\lambda}$. We claim $|C_d| \ll J\sqrt{\lambda} + 1/\sqrt{\lambda}$ (cf. [MV, Theorem 16.7]), which therefore reduces to $|C_d| \ll J\sqrt{\lambda}$. Indeed, if $\lambda \ge 1/16$ then $|C_d| \le J \le 4J\sqrt{\lambda}$ trivially. If $\lambda < 1/16$, then the $\Delta_n$ cover a total range $O(J\lambda)$ and hence approach at most $O(1 + J\lambda)$ integers within $\sqrt{\lambda} < 1/4$. Since $\Delta_{n+1} - \Delta_n \gg \lambda$, at most $O(1/\sqrt{\lambda})$ increments fall within $\sqrt{\lambda}$ of each integer, totaling $O((1+J\lambda)/\sqrt{\lambda})$ removed indices. On each of the $O(1 + J\lambda)$ remaining runs, subtracting an integer linear phase and applying Kusmin–Landau costs $O(1/\sqrt{\lambda})$, while the $O(1 + J\lambda)$ run-endpoint terms are also $O((1 + J\lambda)/\sqrt{\lambda})$ because $\lambda < 1/16$ implies $1 < 1/\sqrt{\lambda}$. This proves $|C_d| \ll J\sqrt{\lambda} + 1/\sqrt{\lambda} \ll J\sqrt{\lambda}$.
 
 Summing over $1 \le d < D$ and using $T \ge J$ and $D \le J/T^{1/3}$ gives
 
@@ -519,7 +527,7 @@ This AI-assisted preprint grew out of work on describing sets through their excl
 
 - **[And98]** M. E. Andersson, *Das Flaviussche Sieb*, Acta Arith. **85** (1998), no. 4, 301–307. [DOI:10.4064/aa-85-4-301-307](https://doi.org/10.4064/aa-85-4-301-307) · [PDF](https://matwbn.icm.edu.pl/ksiazki/aa/aa85/aa8542.pdf)
 - **[ANTEDB]** T. Tao, T. Trudgian, and A. Yang, *Analytic Number Theory Exponent Database (ANTEDB)*, Blueprint (accessed 2026-12-15): [Chapter 4 (Phase functions, Def. 4.1)](https://teorth.github.io/expdb/blueprint/beta-chapter.html) and [Chapter 5 (Exponent pairs, Def. 5.1, Lem. 5.2, Prop. 5.10, Thm. 5.12)](https://teorth.github.io/expdb/blueprint/exponent-pairs-chapter.html).
-- **[BL95]** D. M. Broline and D. E. Loeb, *The combinatorics of Mancala-type games: Ayo, Tchoukaillon, and $1/\pi$*, UMAP J. **16** (1995), no. 1, 21–36. [arXiv:math/9502225](https://arxiv.org/abs/math/9502225)
+- **[BL95]** D. M. Broline and D. E. Loeb, The combinatorics of Mancala-type games: Ayo, Tchoukaillon, and $1/\pi$, UMAP J. **16** (1995), no. 1, 21–36. [arXiv:math/9502225](https://arxiv.org/abs/math/9502225)
 - **[Bou17]** J. Bourgain, *Decoupling, exponential sums and the Riemann zeta function*, J. Amer. Math. Soc. **30** (2017), no. 1, 205–224 (Theorem 6; pp. 20–21 in [arXiv:1408.5794](https://arxiv.org/abs/1408.5794)).
 - **[EJ58]** P. Erdős and E. Jabotinsky, *On sequences of integers generated by a sieving process*, Nederl. Akad. Wetensch. Proc. Ser. A **61** = Indag. Math. **20** (1958), 115–128.
 - **[GK91]** S. W. Graham and G. Kolesnik, *Van der Corput's Method of Exponential Sums*, London Math. Soc. Lecture Note Ser., vol. 126, Cambridge University Press, 1991.
